@@ -1,7 +1,10 @@
 class Solution:
     def isPalindrome(self, x: int) -> bool:
+        if x<0:
+            return False
+
         # for even integer
-        arr = list(str(x))
+        arr = str(x)
         right = 0
         left = len(arr)-1
         while right<left:
