@@ -14,7 +14,3 @@ class Solution:
                 return False
         
         return True
-
-
-        # for index,digit in enumerate(digit_list):
-        #     print(digit)
