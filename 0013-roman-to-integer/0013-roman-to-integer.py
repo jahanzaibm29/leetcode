@@ -11,23 +11,8 @@ class Solution:
         sum=0
         i=0
         while i<len(s):
-            if i+1<len(s) and s[i] =='I'and s[i+1] == 'V':
-                sum += 4
-                i=i+2
-            elif i+1<len(s) and s[i] =='I'and s[i+1] == 'X':
-                sum += 9
-                i=i+2
-            elif i+1<len(s) and s[i] =='X'and s[i+1] == 'L':
-                sum += 40
-                i=i+2
-            elif i+1<len(s) and s[i] =='X'and s[i+1] == 'C':
-                sum += 90
-                i=i+2
-            elif i+1<len(s) and s[i] =='C'and s[i+1] == 'D':
-                sum += 400
-                i=i+2
-            elif i+1<len(s) and s[i] =='C'and s[i+1] == 'M':
-                sum += 900
+            if i+1<len(s) and hashMap[s[i]]<hashMap[s[i+1]]:
+                sum = sum + (hashMap[s[i+1]]-hashMap[s[i]])
                 i=i+2
             else:
                 sum += hashMap[s[i]]
