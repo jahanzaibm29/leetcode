@@ -12,7 +12,6 @@ class Solution:
         while l1 and l2:
             if l1.val+l2.val+carry> 9:
                 node=ListNode((l1.val+l2.val+carry) % 10)
-                print(node.val)
                 current.next = node
                 carry=1
             else:
