@@ -1,7 +1,7 @@
 class Solution:
     def searchInsert(self, nums: List[int], target: int) -> int:
         left, right = 0, len(nums) - 1
-
+        
         while left <= right:
             mid = (left + right) // 2
 
@@ -11,4 +11,4 @@ class Solution:
                 left = mid + 1   # search right half
             else:
                 right = mid - 1  # search left half
-        return right+1
+        return left
