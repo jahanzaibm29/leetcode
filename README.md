@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/jahanzaibm29/leetcode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/jahanzaibm29/leetcode/tree/master/0069-sqrtx) |
+| [0278-first-bad-version](https://github.com/jahanzaibm29/leetcode/tree/master/0278-first-bad-version) |
 ## String Matching
 |  |
 | ------- |
@@ -96,4 +97,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/jahanzaibm29/leetcode/tree/master/0217-contains-duplicate) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/jahanzaibm29/leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
