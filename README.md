@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/jahanzaibm29/leetcode/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/jahanzaibm29/leetcode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/jahanzaibm29/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/jahanzaibm29/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/jahanzaibm29/leetcode/tree/master/0217-contains-duplicate) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/jahanzaibm29/leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 ## Hash Table
@@ -72,11 +73,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/jahanzaibm29/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0088-merge-sorted-array](https://github.com/jahanzaibm29/leetcode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/jahanzaibm29/leetcode/tree/master/0125-valid-palindrome) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/jahanzaibm29/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Binary Search
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/jahanzaibm29/leetcode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/jahanzaibm29/leetcode/tree/master/0069-sqrtx) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/jahanzaibm29/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0278-first-bad-version](https://github.com/jahanzaibm29/leetcode/tree/master/0278-first-bad-version) |
 ## String Matching
 |  |
