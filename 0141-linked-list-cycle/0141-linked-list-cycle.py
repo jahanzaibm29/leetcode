@@ -6,14 +6,13 @@
 
 class Solution:
     def hasCycle(self, head: Optional[ListNode]) -> bool:
-        current=head
         visited= set()
-        while current:
-            if current in visited:
+        while head:
+            if head in visited:
                 return True
             else:
-                visited.add(current)
-                current=current.next
+                visited.add(head)
+                head=head.next
                 
         return False
         
