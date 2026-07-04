@@ -3,16 +3,13 @@ class Solution:
         record = []
         for op in operations:
             if op == "D":
-                record.append(int(record[-1]*2))
+                record.append(record[-1]*2)
             elif op == "C":
                 record.pop()
             elif op == '+':
-                record.append(int(record[-1]+record[-2]))
+                record.append(record[-1]+record[-2])
             else:
                 record.append(int(op))
-        result=0
-        while record:
-            result += record.pop()
-        return result
+        return sum(record)
 
         
