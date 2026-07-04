@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/jahanzaibm29/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/jahanzaibm29/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/jahanzaibm29/leetcode/tree/master/0217-contains-duplicate) |
+| [0682-baseball-game](https://github.com/jahanzaibm29/leetcode/tree/master/0682-baseball-game) |
 | [0977-squares-of-a-sorted-array](https://github.com/jahanzaibm29/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/jahanzaibm29/leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 ## Hash Table
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/jahanzaibm29/leetcode/tree/master/0020-valid-parentheses) |
+| [0682-baseball-game](https://github.com/jahanzaibm29/leetcode/tree/master/0682-baseball-game) |
 ## Two Pointers
 |  |
 | ------- |
@@ -102,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/jahanzaibm29/leetcode/tree/master/0067-add-binary) |
+| [0682-baseball-game](https://github.com/jahanzaibm29/leetcode/tree/master/0682-baseball-game) |
 ## Dynamic Programming
 |  |
 | ------- |
