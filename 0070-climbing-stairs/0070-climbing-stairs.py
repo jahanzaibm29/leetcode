@@ -1,14 +1,15 @@
 class Solution:
+    memo={}
     def climbStairs(self, n: int) -> int:
-        if n <= 2:
-            return n
+        if n ==1:
+            return 1
+        if n==2:
+            return 2
+        if n<=0:
+            return 0
+        if n in self.memo:
+            return self.memo[n]
+        else:
+            self.memo[n]=self.climbStairs(n-2)+self.climbStairs(n-1)
 
-        first = 1
-        second = 2
-
-        for i in range(3, n + 1):
-            current = first + second
-            first = second
-            second = current
-
-        return second
+        return self.climbStairs(n-2)+self.climbStairs(n-1)
