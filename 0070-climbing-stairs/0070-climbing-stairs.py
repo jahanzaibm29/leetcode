@@ -9,7 +9,6 @@ class Solution:
             return 0
         if n in self.memo:
             return self.memo[n]
-        else:
-            self.memo[n]=self.climbStairs(n-2)+self.climbStairs(n-1)
+        self.memo[n]=self.climbStairs(n-2)+self.climbStairs(n-1)
 
-        return self.climbStairs(n-2)+self.climbStairs(n-1)
+        return self.memo[n]
