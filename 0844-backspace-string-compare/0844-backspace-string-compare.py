@@ -3,13 +3,13 @@ class Solution:
         text1=[]
         text2=[]
         for txt in s:
-            if txt is '#':
+            if txt == '#':
                 if text1:
                     text1.pop()
             else:
                 text1.append(txt)
         for txt in t:
-            if txt is '#':
+            if txt == '#':
                 if text2:
                     text2.pop()
             else:
