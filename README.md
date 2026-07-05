@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/jahanzaibm29/leetcode/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/jahanzaibm29/leetcode/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/jahanzaibm29/leetcode/tree/master/0125-valid-palindrome) |
+| [0844-backspace-string-compare](https://github.com/jahanzaibm29/leetcode/tree/master/0844-backspace-string-compare) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/jahanzaibm29/leetcode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/jahanzaibm29/leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 ## Trie
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/jahanzaibm29/leetcode/tree/master/0020-valid-parentheses) |
 | [0682-baseball-game](https://github.com/jahanzaibm29/leetcode/tree/master/0682-baseball-game) |
+| [0844-backspace-string-compare](https://github.com/jahanzaibm29/leetcode/tree/master/0844-backspace-string-compare) |
 ## Two Pointers
 |  |
 | ------- |
@@ -83,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/jahanzaibm29/leetcode/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/jahanzaibm29/leetcode/tree/master/0141-linked-list-cycle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/jahanzaibm29/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0844-backspace-string-compare](https://github.com/jahanzaibm29/leetcode/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/jahanzaibm29/leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/jahanzaibm29/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 ## Binary Search
@@ -105,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/jahanzaibm29/leetcode/tree/master/0067-add-binary) |
 | [0682-baseball-game](https://github.com/jahanzaibm29/leetcode/tree/master/0682-baseball-game) |
+| [0844-backspace-string-compare](https://github.com/jahanzaibm29/leetcode/tree/master/0844-backspace-string-compare) |
 ## Dynamic Programming
 |  |
 | ------- |
