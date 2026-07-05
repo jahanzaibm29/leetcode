@@ -18,8 +18,6 @@ class Solution:
             if text1.pop() != text2.pop():
                 return False
         if text1 or text2:
-            print(text1)
-            print(text2)
             return False
         else:
             return True 
