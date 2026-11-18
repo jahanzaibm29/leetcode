@@ -5,8 +5,6 @@ class Solution:
         maxArea=0
         while start < end:
             area = min(height[start],height[end])* (end+ - start)
-            # print("min : ",min(height[start],height[end]))
-            # print("range : ",(end+1) - start)
             if area > maxArea:
                 maxArea = area
             if height[start]< height[end]:
