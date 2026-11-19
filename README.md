@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/jahanzaibm29/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/jahanzaibm29/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/jahanzaibm29/leetcode/tree/master/0217-contains-duplicate) |
+| [0376-wiggle-subsequence](https://github.com/jahanzaibm29/leetcode/tree/master/0376-wiggle-subsequence) |
 | [0682-baseball-game](https://github.com/jahanzaibm29/leetcode/tree/master/0682-baseball-game) |
 | [0977-squares-of-a-sorted-array](https://github.com/jahanzaibm29/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/jahanzaibm29/leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/jahanzaibm29/leetcode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/jahanzaibm29/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0376-wiggle-subsequence](https://github.com/jahanzaibm29/leetcode/tree/master/0376-wiggle-subsequence) |
 | [0509-fibonacci-number](https://github.com/jahanzaibm29/leetcode/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
@@ -216,4 +218,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/jahanzaibm29/leetcode/tree/master/0011-container-with-most-water) |
+| [0376-wiggle-subsequence](https://github.com/jahanzaibm29/leetcode/tree/master/0376-wiggle-subsequence) |
 <!---LeetCode Topics End-->
