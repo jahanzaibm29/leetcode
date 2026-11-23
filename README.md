@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/jahanzaibm29/leetcode/tree/master/0682-baseball-game) |
 | [0977-squares-of-a-sorted-array](https://github.com/jahanzaibm29/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1352-product-of-the-last-k-numbers](https://github.com/jahanzaibm29/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
+| [1929-concatenation-of-array](https://github.com/jahanzaibm29/leetcode/tree/master/1929-concatenation-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/jahanzaibm29/leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 ## Hash Table
 |  |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/jahanzaibm29/leetcode/tree/master/0067-add-binary) |
 | [0682-baseball-game](https://github.com/jahanzaibm29/leetcode/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/jahanzaibm29/leetcode/tree/master/0844-backspace-string-compare) |
+| [1929-concatenation-of-array](https://github.com/jahanzaibm29/leetcode/tree/master/1929-concatenation-of-array) |
 ## Dynamic Programming
 |  |
 | ------- |
