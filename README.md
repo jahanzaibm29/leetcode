@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/jahanzaibm29/leetcode/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/jahanzaibm29/leetcode/tree/master/0509-fibonacci-number) |
 | [1352-product-of-the-last-k-numbers](https://github.com/jahanzaibm29/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
+| [3360-stone-removal-game](https://github.com/jahanzaibm29/leetcode/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/jahanzaibm29/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## String
 |  |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/jahanzaibm29/leetcode/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/jahanzaibm29/leetcode/tree/master/0844-backspace-string-compare) |
 | [1929-concatenation-of-array](https://github.com/jahanzaibm29/leetcode/tree/master/1929-concatenation-of-array) |
+| [3360-stone-removal-game](https://github.com/jahanzaibm29/leetcode/tree/master/3360-stone-removal-game) |
 ## Dynamic Programming
 |  |
 | ------- |
