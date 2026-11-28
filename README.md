@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3411-maximum-subarray-with-equal-products](https://github.com/jahanzaibm29/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3934-smallest-unique-subarray](https://github.com/jahanzaibm29/leetcode/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/jahanzaibm29/leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/jahanzaibm29/leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/jahanzaibm29/leetcode/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/jahanzaibm29/leetcode/tree/master/0217-contains-duplicate) |
 | [0977-squares-of-a-sorted-array](https://github.com/jahanzaibm29/leetcode/tree/master/0977-squares-of-a-sorted-array) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/jahanzaibm29/leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Interactive
 |  |
 | ------- |
@@ -237,12 +239,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0355-design-twitter](https://github.com/jahanzaibm29/leetcode/tree/master/0355-design-twitter) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/jahanzaibm29/leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Greedy
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/jahanzaibm29/leetcode/tree/master/0011-container-with-most-water) |
 | [0376-wiggle-subsequence](https://github.com/jahanzaibm29/leetcode/tree/master/0376-wiggle-subsequence) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/jahanzaibm29/leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/jahanzaibm29/leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Data Stream
 |  |
 | ------- |
