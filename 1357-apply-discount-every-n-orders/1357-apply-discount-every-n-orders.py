@@ -6,8 +6,6 @@ class Cashier:
         self.nextDiscount+= n
         self.itemToPrice = dict(zip(products,prices))
         self.discount = discount
-        print(self.itemToPrice)
-        print(self.nextDiscount)
 
         
 
@@ -16,7 +14,6 @@ class Cashier:
         self.currentCustomer+=1
         for i in range(len(product)):
             subtotal += self.itemToPrice[product[i]]*amount[i]
-        print(subtotal)
         if self.currentCustomer == self.nextDiscount:
             self.nextDiscount += self.n
             return subtotal * ((100-self.discount)/100)
