@@ -1,9 +1,8 @@
 class Cashier:
-    nextDiscount=0
-    currentCustomer=0
     def __init__(self, n: int, discount: int, products: list[int], prices: list[int]):
+        self.currentCustomer=0
         self.n = n
-        self.nextDiscount+= n
+        self.nextDiscount = n
         self.itemToPrice = dict(zip(products,prices))
         self.discount = discount
 
