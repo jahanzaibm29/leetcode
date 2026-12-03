@@ -21,8 +21,6 @@ class Solution:
 
         while left < right:
             mid = (left + right) // 2
-            print("upper bound : ",mid)
-            print("multiple included : ",countUgly(mid))
             if countUgly(mid) >= n:
                 right = mid
             else:
