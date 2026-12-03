@@ -11,7 +11,7 @@ class Solution:
             abc = lcm(ab, c)
 
             return (
-                x // a + x // b + x // c
+                x // a + x // b + x // c 
                 - x // ab - x // ac - x // bc
                 + x // abc
             )
@@ -21,7 +21,8 @@ class Solution:
 
         while left < right:
             mid = (left + right) // 2
-
+            print("upper bound : ",mid)
+            print("multiple included : ",countUgly(mid))
             if countUgly(mid) >= n:
                 right = mid
             else:
