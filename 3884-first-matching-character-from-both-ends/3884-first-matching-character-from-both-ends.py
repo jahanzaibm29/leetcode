@@ -5,7 +5,6 @@ class Solution:
         for i in range(n):
             if s[i] == s[n-i-1]:
                 same=min(same,i)
-        print(same)
         if same is math.inf:
             return -1
         else: return same
