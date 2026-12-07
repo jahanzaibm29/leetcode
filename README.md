@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/jahanzaibm29/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/jahanzaibm29/leetcode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/jahanzaibm29/leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/jahanzaibm29/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/jahanzaibm29/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/jahanzaibm29/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/jahanzaibm29/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -165,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/jahanzaibm29/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0376-wiggle-subsequence](https://github.com/jahanzaibm29/leetcode/tree/master/0376-wiggle-subsequence) |
 | [0509-fibonacci-number](https://github.com/jahanzaibm29/leetcode/tree/master/0509-fibonacci-number) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/jahanzaibm29/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/jahanzaibm29/leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Memoization
 |  |
@@ -263,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/jahanzaibm29/leetcode/tree/master/0011-container-with-most-water) |
 | [0376-wiggle-subsequence](https://github.com/jahanzaibm29/leetcode/tree/master/0376-wiggle-subsequence) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/jahanzaibm29/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/jahanzaibm29/leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/jahanzaibm29/leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Data Stream
