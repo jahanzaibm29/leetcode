@@ -8,8 +8,6 @@ class Solution:
         totalSum=sum(nums)
         leftSum=0
         while left<=n-1:
-            lower=0
-            upper=0
             leftSum+=nums[left]
             lower = leftSum//(left+1)
             if left == n-1:upper=0
