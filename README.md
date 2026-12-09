@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/jahanzaibm29/leetcode/tree/master/1929-concatenation-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/jahanzaibm29/leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2256-minimum-average-difference](https://github.com/jahanzaibm29/leetcode/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/jahanzaibm29/leetcode/tree/master/2301-match-substring-after-replacement) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/jahanzaibm29/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3934-smallest-unique-subarray](https://github.com/jahanzaibm29/leetcode/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/jahanzaibm29/leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/jahanzaibm29/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/jahanzaibm29/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/jahanzaibm29/leetcode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [2301-match-substring-after-replacement](https://github.com/jahanzaibm29/leetcode/tree/master/2301-match-substring-after-replacement) |
 | [3934-smallest-unique-subarray](https://github.com/jahanzaibm29/leetcode/tree/master/3934-smallest-unique-subarray) |
 ## Math
 |  |
@@ -100,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/jahanzaibm29/leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/jahanzaibm29/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/jahanzaibm29/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2301-match-substring-after-replacement](https://github.com/jahanzaibm29/leetcode/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/jahanzaibm29/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/jahanzaibm29/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Trie
@@ -146,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/jahanzaibm29/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/jahanzaibm29/leetcode/tree/master/2301-match-substring-after-replacement) |
 ## Bit Manipulation
 |  |
 | ------- |
