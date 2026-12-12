@@ -5,12 +5,8 @@ class Solution:
         nums=[]
         for item in dup:
             heapq.heappush_max(nums,abs(item))        
-        print(nums)   
         largest = heapq.heappop_max(nums)
-        print("largest : ",largest)
-        secondlargest = heapq.heappop_max(nums)
-        print("2nd largest : ",secondlargest)
-        
+        secondlargest = heapq.heappop_max(nums)        
         prod=1
         if secondlargest == 0:
             prod = abs(prod*10**5*largest*heapq.heappop_max(nums))
