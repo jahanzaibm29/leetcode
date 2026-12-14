@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/jahanzaibm29/leetcode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/jahanzaibm29/leetcode/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/jahanzaibm29/leetcode/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/jahanzaibm29/leetcode/tree/master/0258-add-digits) |
 | [0509-fibonacci-number](https://github.com/jahanzaibm29/leetcode/tree/master/0509-fibonacci-number) |
 | [1201-ugly-number-iii](https://github.com/jahanzaibm29/leetcode/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/jahanzaibm29/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/jahanzaibm29/leetcode/tree/master/0067-add-binary) |
+| [0258-add-digits](https://github.com/jahanzaibm29/leetcode/tree/master/0258-add-digits) |
 | [0682-baseball-game](https://github.com/jahanzaibm29/leetcode/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/jahanzaibm29/leetcode/tree/master/0844-backspace-string-compare) |
 | [1929-concatenation-of-array](https://github.com/jahanzaibm29/leetcode/tree/master/1929-concatenation-of-array) |
@@ -300,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/jahanzaibm29/leetcode/tree/master/0258-add-digits) |
 | [1201-ugly-number-iii](https://github.com/jahanzaibm29/leetcode/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/jahanzaibm29/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Rolling Hash
