@@ -10,4 +10,5 @@ class Solution:
             if distinct:
                 key_of_largest_val = max(distinct, key=distinct.get)
                 distinct.pop(key_of_largest_val)
+            else: break
         return sum(distinct.values())
